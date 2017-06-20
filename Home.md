@@ -23,3 +23,5 @@ kinds of networks (including undirected and weighted ones) on a
 wide range of network domains. The algorithm’s performance is
 compared to the state-of-the-art network embedding methods on
 various network datasets.
+
+[See the full paper here](https://github.com/shl202/CSE291-F/blob/master/CSE291F_final_report.pdf)
